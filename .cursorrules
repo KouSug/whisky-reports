@@ -1,0 +1,26 @@
+# Whisky Tasting Reports - Project Rules
+
+このプロジェクトは、ウイスキーのテイスティング記録を美しく、簡単に残すためのWebアプリケーションです。
+
+## 技術スタック
+- **Frontend**: React 18 (Vite 5)
+- **Language**: TypeScript
+- **Styling**: Vanilla CSS (Premium Dark Theme)
+- **State Management**: React Hooks (useState, useEffect)
+- **Data Persistence**: LocalStorage
+
+## 環境制約
+- **Node.js**: v20.10.0 (ユーザー環境)
+  - Vite 6 は Node.js 20.19+ が必要なため、意図的に **Vite 5** を使用しています。
+  - React は Vite 5 との互換性および安定性のために **React 18** を使用しています。
+- **Security Context**:
+  - `crypto.randomUUID()` が動作しない可能性がある環境を考慮し、ID生成には `Math.random()` ベースの独自ロジックを使用しています。
+
+## デザイン原則
+- **Premium Aesthetics**: バーのような落ち着いた高級感を演出するため、ダークテーマ（`#0c0c0c`）とゴールド（`#d4af37`）を基調としています。
+- **Responsive**: PCおよびモバイルデバイスで快適に閲覧・入力できるグリッドレイアウト。
+
+## 開発ルール
+- 新しいコンポーネントを作成する際は `src/index.css` の変数とスタイルガイドに従ってください。
+- データ構造の変更は `src/types.ts` で定義し、すべてのコンポーネントで整合性を保ってください。
+- 外部APIは使用せず、すべてのデータはブラウザの `LocalStorage` に保存します。
